@@ -2,7 +2,6 @@ This is a React-based Todo application that includes Login and Signup functional
 
 <img width="1920" height="911" alt="image" src="https://github.com/user-attachments/assets/e01d3242-98cc-4e4c-9118-417100260b57" />
 
-
 The application uses React Router to handle multiple pages such as Login, Signup, and the Todo dashboard. After successful authentication, users are programmatically redirected using the useNavigate hook, ensuring smooth navigation and protected routes.
 
 Props are used to pass data and functions between components, keeping the app modular and reusable. The useLocation hook helps manage route-based behavior, such as identifying the current page and controlling access or UI changes based on navigation state.
